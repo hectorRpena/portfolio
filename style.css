@@ -4,3 +4,4 @@ footer{text-align:center}
 
 .case{max-width:92ch;margin:0 0 8px}.case h2{font-size:22px;margin:28px 0 8px;color:#8ed7f5}.case h2:first-child{margin-top:0}.case p{color:#d0e1eb;margin:0}.tags{margin:24px 0 18px}
 .proj h3{font-size:19px;color:#8ed7f5;margin:18px 0 6px}.proj h2+h3{margin-top:4px}.proj p{margin:0 0 4px}.proj .btn{align-self:center;margin-top:auto}.proj p:last-of-type{margin-bottom:22px}
+.btns{align-self:stretch;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:auto}.btns .btn{margin-top:0}
